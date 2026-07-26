@@ -83,4 +83,4 @@ Deploy the `dist/` folder to **Netlify**, **Vercel**, or **GitHub Pages**.
 
 ## Live Demo
 
-Add your deployed URL here once published.
+https://futuretask1-mu.vercel.app 
